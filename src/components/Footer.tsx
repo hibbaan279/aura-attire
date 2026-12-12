@@ -21,6 +21,13 @@ const InstagramIcon = ({ className = "w-4 h-4" }: { className?: string }) => (
   </svg>
 );
 
+const BRAND_EMAIL = "auraattire990@gmail.com";
+const GMAIL_DRAFT_URL = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+  BRAND_EMAIL
+)}&su=${encodeURIComponent("Aura Attire Inquiry")}&body=${encodeURIComponent(
+  "Hi Aura Attire Team,\n\n"
+)}`;
+
 export const Footer = () => {
   return (
     <footer className="bg-[#0A0A0A] border-t border-[#6F572E]/40 text-[#AAA39A] pt-12 sm:pt-16 pb-8 sm:pb-12">
@@ -43,9 +50,12 @@ export const Footer = () => {
                 <InstagramIcon className="w-4 h-4" />
               </a>
               <a
-                href="mailto:auraattire990@gmail.com"
+                href={GMAIL_DRAFT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full border border-[#6F572E]/50 flex items-center justify-center text-[#D4AF67] hover:text-[#080808] hover:bg-[#D4AF67] transition-all"
-                aria-label="Email: auraattire990@gmail.com"
+                aria-label="Draft email to auraattire990@gmail.com"
+                title="Draft email to auraattire990@gmail.com"
               >
                 <Mail className="w-4 h-4" />
               </a>
@@ -138,7 +148,9 @@ export const Footer = () => {
                 <span className="text-[#D4AF67] font-semibold">@aura_attire9</span>
               </a>
               <a
-                href="mailto:auraattire990@gmail.com"
+                href={GMAIL_DRAFT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-1.5 text-[#AAA39A] hover:text-[#D4AF67] transition-colors"
               >
                 <Mail className="w-3 h-3 text-[#D4AF67] flex-shrink-0" />
